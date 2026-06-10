@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio website</title>
+
+    <!-- font aawesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+    <!-- file css -->
+     <link rel="stylesheet" href="styel.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo"><span>MA</span>Code</a>
+            <ul class="links">
+                <li class="active"><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Conact</a></li>
+            </ul>
+
+
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
+            <i id="btnMenu" class="fa-solid fa-bars"></i>
+
+        </nav>
+    </header>
+
+
+
+    <div class="hero-sec">
+        <div class="contanier">
+            <div class="div-text">
+                
+                  <h4>Hello my name is </h4>
+                 
+                <h1>Mohamed Ahmed</h1>
+                <span>Front End Developer</span>
+                <p>My name is Mohamed Ahmed. I am an Information Systems student and a Front-End Developer.
+                     I live in Egypt. In my free time, I love playing football.
+                      I am also blessed with many great friends whom I love dearly</p>
+                  <a href="#" class="btn">My Works</a>
+            </div>
+
+
+            <div class="div-img">
+                <img src="hero.img.png" alt="">
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+
+           let btnMenu = document.getElementById("btnMenu");
+           let Navlinks = document.querySelector(".links");
+
+           btnMenu.onclick = function (){
+            btnMenu.classList.toggle("fa-times")
+            Navlinks.classList.toggle("active")
+           }
+
+      
+    </script>
+</body>
+</html>
